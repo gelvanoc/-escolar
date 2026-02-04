@@ -1,0 +1,85 @@
+═══════════════════════════════════════════════════════════════
+  📦 COMO COLOCAR SEU PROJETO NO GITHUB - SUPER FÁCIL!
+═══════════════════════════════════════════════════════════════
+
+✅ TUDO JÁ ESTÁ PREPARADO! SÓ SEGUIR OS 3 PASSOS ABAIXO:
+
+═══════════════════════════════════════════════════════════════
+  PASSO 1: CRIAR REPOSITÓRIO NO GITHUB
+═══════════════════════════════════════════════════════════════
+
+1. Abra seu navegador
+2. Acesse: https://github.com/new
+3. Se não estiver logado, faça login
+4. Preencha:
+   - Repository name: portal-escolar
+   - Description: Sistema de gestão escolar completo
+   - Escolha: Private (recomendado) ou Public
+5. NÃO MARQUE NADA (nem README, nem .gitignore)
+6. Clique em "Create repository"
+
+═══════════════════════════════════════════════════════════════
+  PASSO 2: PREPARAR ARQUIVOS (IMPORTANTE!)
+═══════════════════════════════════════════════════════════════
+
+ANTES de fazer upload, você precisa REMOVER alguns arquivos 
+que contêm dados sensíveis!
+
+📁 Abra a pasta: C:\xampp\htdocs\portal-escolar
+
+🗑️ DELETE estes arquivos (não vão pro GitHub):
+   ✓ config.php (tem suas senhas!)
+   ✓ diagnostico.php
+   ✓ testar_login.php
+   ✓ teste_final.php
+   ✓ autenticar_debug.php
+   ✓ resetar_sistema.php
+   ✓ solucao_final.php
+   ✓ criar_aluno_agora.php
+   ✓ corrigir_matricula.php
+   ✓ corrigir_senhas_alunos.php
+   ✓ atualizar_alunos.php
+   ✓ atualizar_banco.php
+   ✓ atualizar_matriculas.php
+   ✓ adicionar_matricula.php
+   ✓ adicionar_serie_turma.php
+   ✓ adicionar_unique_cpf.php
+   ✓ adicionar_campo_idade.php
+
+⚠️ NÃO DELETE a pasta inteira, só estes arquivos!
+
+═══════════════════════════════════════════════════════════════
+  PASSO 3: FAZER UPLOAD
+═══════════════════════════════════════════════════════════════
+
+Ainda na página do GitHub (depois de criar o repositório):
+
+1. Clique em "uploading an existing file" (link azul)
+2. Abra o Windows Explorer
+3. Vá até: C:\xampp\htdocs\portal-escolar
+4. Selecione TODOS os arquivos e pastas restantes:
+   - Segure Ctrl + A (selecionar tudo)
+5. ARRASTE tudo para a janela do navegador
+6. Aguarde o upload (pode demorar 2-5 minutos)
+7. No campo de mensagem, escreva: "Primeiro commit - Portal Escolar"
+8. Clique em "Commit changes"
+
+═══════════════════════════════════════════════════════════════
+  ✅ PRONTO! SEU PROJETO ESTÁ NO GITHUB!
+═══════════════════════════════════════════════════════════════
+
+Acesse: https://github.com/SEU_USUARIO/portal-escolar
+
+═══════════════════════════════════════════════════════════════
+  📋 ARQUIVOS QUE JÁ ESTÃO PRONTOS:
+═══════════════════════════════════════════════════════════════
+
+✅ .gitignore - Protege arquivos sensíveis
+✅ README.md - Documentação completa e profissional
+✅ config.example.php - Exemplo de configuração
+✅ GUIA_GITHUB.md - Tutorial detalhado de Git
+✅ Todos os outros guias (.md)
+
+═══════════════════════════════════════════════════════════════
+  🎯 TEMPO TOTAL: 5 MINUTOS!
+═══════════════════════════════════════════════════════════════

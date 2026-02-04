@@ -1,0 +1,87 @@
+
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║         🚀 COMO COLOCAR SEU PROJETO NO GITHUB                ║
+║                    SUPER FÁCIL!                               ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+👉 SIGA ESTES 3 PASSOS SIMPLES:
+
+
+═══════════════════════════════════════════════════════════════
+  📄 PASSO 1: ABRA O GUIA VISUAL
+═══════════════════════════════════════════════════════════════
+
+   Procure o arquivo:
+   
+   📁 ABRA_AQUI_GUIA_GITHUB.html
+   
+   Clique duas vezes nele para abrir no navegador.
+   
+   Ele tem TUDO explicado com instruções detalhadas!
+
+
+═══════════════════════════════════════════════════════════════
+  🧹 PASSO 2: LIMPE OS ARQUIVOS
+═══════════════════════════════════════════════════════════════
+
+   Execute o script automático:
+   
+   📁 preparar_para_github.bat
+   
+   Clique duas vezes nele e pressione qualquer tecla.
+   
+   Ele vai remover arquivos sensíveis automaticamente!
+
+
+═══════════════════════════════════════════════════════════════
+  📤 PASSO 3: FAÇA O UPLOAD
+═══════════════════════════════════════════════════════════════
+
+   1. Acesse: https://github.com/new
+   2. Crie repositório: portal-escolar
+   3. Clique em "uploading an existing file"
+   4. Arraste TODOS os arquivos da pasta
+   5. Commit: "Primeiro commit - Portal Escolar"
+   6. Pronto! ✅
+
+
+═══════════════════════════════════════════════════════════════
+  📚 OUTROS ARQUIVOS ÚTEIS:
+═══════════════════════════════════════════════════════════════
+
+   📄 COMO_FAZER_UPLOAD.txt
+      → Instruções em texto simples
+   
+   📄 CHECKLIST_GITHUB.txt
+      → Checklist para imprimir
+   
+   📄 GUIA_GITHUB.md
+      → Guia completo sobre Git
+   
+   📄 README.md
+      → Documentação do projeto (já no GitHub)
+
+
+═══════════════════════════════════════════════════════════════
+  ⚠️  IMPORTANTE:
+═══════════════════════════════════════════════════════════════
+
+   ✅ Seu config.php será REMOVIDO (tem suas senhas!)
+   
+   ✅ Mas criei um BACKUP: BACKUP_config.php
+   
+   ✅ Se precisar recuperar:
+      → Renomeie BACKUP_config.php para config.php
+
+
+═══════════════════════════════════════════════════════════════
+  🎉 PRONTO EM 5 MINUTOS!
+═══════════════════════════════════════════════════════════════
+
+   Comece abrindo: ABRA_AQUI_GUIA_GITHUB.html
+   
+   Boa sorte! 🚀
+

@@ -1,0 +1,97 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║          📦 CHECKLIST: COLOCAR PROJETO NO GITHUB             ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Imprima ou mantenha este checklist ao lado enquanto faz o upload!
+
+═══════════════════════════════════════════════════════════════
+
+□ PASSO 0: PREPARAR ARQUIVOS
+
+   □ Abrir pasta: C:\xampp\htdocs\portal-escolar
+   
+   □ Executar: preparar_para_github.bat
+      (ou deletar manualmente os arquivos listados)
+   
+   □ Confirmar que config.php foi removido
+   
+   □ ✅ Arquivos sensíveis removidos!
+
+═══════════════════════════════════════════════════════════════
+
+□ PASSO 1: CRIAR REPOSITÓRIO
+
+   □ Acessar: https://github.com/new
+   
+   □ Fazer login (se necessário)
+   
+   □ Repository name: portal-escolar
+   
+   □ Description: Sistema de gestão escolar completo
+   
+   □ Escolher: Private ou Public
+   
+   □ NÃO marcar: README, .gitignore, license
+   
+   □ Clicar em: "Create repository"
+   
+   □ ✅ Repositório criado!
+
+═══════════════════════════════════════════════════════════════
+
+□ PASSO 2: FAZER UPLOAD
+
+   □ Clicar em: "uploading an existing file"
+   
+   □ Abrir Windows Explorer
+   
+   □ Ir para: C:\xampp\htdocs\portal-escolar
+   
+   □ Selecionar tudo: Ctrl + A
+   
+   □ Arrastar para o navegador
+   
+   □ Aguardar upload (2-5 min)
+   
+   □ Mensagem: "Primeiro commit - Portal Escolar"
+   
+   □ Clicar em: "Commit changes"
+   
+   □ ✅ Upload concluído!
+
+═══════════════════════════════════════════════════════════════
+
+□ PASSO 3: VERIFICAR
+
+   □ Ver arquivos no GitHub
+   
+   □ Conferir README.md
+   
+   □ Verificar se config.php NÃO está lá
+   
+   □ ✅ Tudo certo!
+
+═══════════════════════════════════════════════════════════════
+
+✅ PROJETO NO GITHUB!
+
+Link do seu projeto:
+https://github.com/SEU_USUARIO/portal-escolar
+
+═══════════════════════════════════════════════════════════════
+
+⚠️  IMPORTANTE:
+
+   □ Guardar config.php original em local seguro
+   
+   □ Você precisa dele para rodar o sistema localmente
+
+═══════════════════════════════════════════════════════════════
+
+🎉 PARABÉNS! SEU PROJETO ESTÁ NO GITHUB!
+
+Tempo total: ~5 minutos
+
+═══════════════════════════════════════════════════════════════

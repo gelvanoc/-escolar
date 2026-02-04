@@ -1,0 +1,57 @@
+# Arquivos de configuração sensíveis
+config.php
+BACKUP_config.php
+conexao.php
+configurar_credenciais.php
+
+# Arquivos temporários e de teste
+diagnostico.php
+testar_login.php
+teste_final.php
+autenticar_debug.php
+resetar_sistema.php
+solucao_final.php
+criar_aluno_agora.php
+corrigir_matricula.php
+corrigir_senhas_alunos.php
+atualizar_alunos.php
+atualizar_banco.php
+atualizar_matriculas.php
+adicionar_matricula.php
+adicionar_serie_turma.php
+adicionar_unique_cpf.php
+adicionar_campo_idade.php
+
+# Imagens de usuários (dados sensíveis)
+img/alunos/*
+img/professores/*
+img/noticias/*
+!img/alunos/sem-foto.jpg
+!img/alunos/usuario-icone.jpg
+!img/professores/sem-foto.jpg
+!img/professores/usuario-icone.jpg
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Backups
+*.bak
+*.backup
+*.old
+*.tmp
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Windows
+ehthumbs.db
+Desktop.ini
